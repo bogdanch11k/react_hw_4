@@ -1,0 +1,45 @@
+.schedule-card {
+  display: flex;
+  background-color: #fff;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 8px; 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+  align-items: flex-start;
+}
+
+.schedule-time {
+  display: flex;
+  flex-direction: column;
+  min-width: 60px;
+  margin-right: 20px;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.time-start {
+  font-weight: bold;
+  color: #333;
+}
+
+.time-duration {
+  font-size: 0.8rem;
+  margin-top: 4px;
+}
+
+.schedule-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.subject-title {
+  margin: 0 0 5px 0;
+  font-size: 1.1rem;
+  color: #2c3e50;
+}
+
+.classroom, .teacher {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #7f8c8d;
+}

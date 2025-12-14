@@ -1,0 +1,27 @@
+.schedules-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+.schedules-header {
+  margin-bottom: 30px;
+  border-bottom: 2px solid #eaeaea;
+  padding-bottom: 15px;
+}
+
+.schedules-header h1 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 1.8rem;
+}
+
+.date-subtitle {
+  margin: 5px 0 0 0;
+  color: #95a5a6;
+  font-size: 0.95rem;
+}
